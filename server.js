@@ -6,7 +6,7 @@ app.get('/', (req, res) => {
   res.json({
     nombre: 'Samuel Nehemias Coyoy Perez',
     carnet: '202200198',
-    cancionFavorita: 'Linkin Park - One more light',
+    albumFavorito: 'Linkin Park - Meteora',
   });
 });
 
